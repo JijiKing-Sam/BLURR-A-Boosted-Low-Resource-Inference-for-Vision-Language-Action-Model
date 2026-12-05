@@ -13,9 +13,13 @@ It **keeps the original checkpoints and APIs unchanged**, and accelerates contro
 - running the decoder in **BF16 with compiled kernels and FlashAttention**, and
 - using a **single-step rollout schedule** instead of multi-step flows.
 
-This repository provides the demo code and short video clips used in our WWW 2026 demo submission.
+This repository provides the demo code and short video clips used in our WWW 2026 demo paper.
 
-2026.01.12 Paper has been accepted as a demo paper at the theWebConf2026 conference.
+**Paper:** [BLURR: A Boosted Low-Resource Inference for Vision-Language-Action Model](https://doi.org/10.1145/3774905.3793142). Companion Proceedings of the ACM Web Conference 2026 (WWW '26), Demo Track, pp. 225–228.
+
+**Authors:** Xiaoyu Ma\*, Zhengqing Yuan\*, Zheyuan Zhang, Kaiwen Shi, Lichao Sun, Yanfang Ye (\* equal contribution)
+
+**News:** 2026.01.12, accepted to the WWW 2026 Demo Track.
 
 ---
 
@@ -278,4 +282,20 @@ BLURR-A-Boosted-Low-Resource-Inference-for-Vision-Language-Action-Model/
     ├── demo_carrot_on_plate_base.mp4
     ├── demo_carrot_on_plate.mp4
     └── ... (other clips)
+```
+
+---
+
+## Citation
+
+```bibtex
+@inproceedings{ma2026blurr,
+  title     = {BLURR: A Boosted Low-Resource Inference for Vision-Language-Action Model},
+  author    = {Ma, Xiaoyu and Yuan, Zhengqing and Zhang, Zheyuan and Shi, Kaiwen and Sun, Lichao and Ye, Yanfang},
+  booktitle = {Companion Proceedings of the ACM Web Conference 2026},
+  pages     = {225--228},
+  year      = {2026},
+  publisher = {ACM},
+  doi       = {10.1145/3774905.3793142}
+}
 ```
